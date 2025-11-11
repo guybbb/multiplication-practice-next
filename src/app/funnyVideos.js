@@ -241,8 +241,66 @@ const funnyAnimals2 = [
   },
 ]
 
+const moreFunnyVideos = [
+  {
+    title: "Trying not to laugh! 🤣🤣 (4k memes) #shorts.  click the blue Join button to support my animations",
+    link: "http://www.youtube.com/watch?v=sxmTTS4qros",
+  },
+  {
+    title: "How overthinking shows in 5 seconds #nervous #scare #funnyvideos #afv",
+    link: "http://www.youtube.com/watch?v=wbls4pFGEdw",
+  },
+  {
+    title: "But she doesn’t forget anything 🥲 Wait for it… #sisters #funnyvideos #funny #meme #comedy #prank",
+    link: "http://www.youtube.com/watch?v=2ZLv5RP6wo8",
+  },
+  {
+    title: "Lemon Prank 🤣 #funny #short #video #subscribe",
+    link: "http://www.youtube.com/watch?v=TGn82xT4f9s",
+  },
+  {
+    title: "WWF two kids#fakitchen #trending #funny short #video 🙅",
+    link: "http://www.youtube.com/watch?v=YXbI7X5aCn8",
+  },
+  {
+    title: "stairs are very treacherous 🎥: unamamiloca (TikTok), #shorts",
+    link: "http://www.youtube.com/watch?v=F3qE951zzqA",
+  },
+  {
+    title: "funny animals video 2021",
+    link: "http://www.youtube.com/watch?v=-TjojsxYU6U",
+  },
+  {
+    title: "Try not to laugh! 😂 #funny #animalvideos #cute",
+    link: "http://www.youtube.com/watch?v=j1bP08fooHE",
+  },
+  {
+    title: "or worse yet, an ELECTRIC EEL 🙀 🎥: pjordan922 (TT), #shorts",
+    link: "http://www.youtube.com/watch?v=z4OC3pYuOUw",
+  },
+  {
+    title: "Majestic Growth of Wild Animals #funny #cute #animals",
+    link: "http://www.youtube.com/watch?v=w6y0mxkZVp0",
+  },
+  {
+    title: "8 Rollin' Wild",
+    link: "http://www.youtube.com/watch?v=lhM9cft4tmQ",
+  },
+  {
+    title: "Ducky Happy Juice 😇🐤 #animation #ducky #happyjuice #funny",
+    link: "http://www.youtube.com/watch?v=qe3lzbs47UY",
+  },
+  {
+    title: "The Bread - Animated Short Film by GULU",
+    link: "http://www.youtube.com/watch?v=Wlf1T5nrO50",
+  },
+  {
+    title: "Why You Should NEVER Take a Break / Funny animated short film",
+    link: "http://www.youtube.com/watch?v=CBi0HUmTrkI",
+  },
+];
  
-export const funnyVideos = [...funnyAnimals2].map(
+export const funnyVideos = [...funnyAnimals2, ...moreFunnyVideos].map(
   (video) => ({
     ...video,
     link: convertToEmbedLink(video.link),
